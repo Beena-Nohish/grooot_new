@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "337223964682",
+    "firebase_url": "https://grooot-3a594-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "grooot-3a594",
+    "storage_bucket": "grooot-3a594.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:337223964682:android:b74523d0e0a86b21c227f3",
+        "android_client_info": {
+          "package_name": "com.grooot.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBlYSQ9vvFlt6-vBZtFZatkttt3Ifqg6r8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
